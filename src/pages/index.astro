@@ -1,7 +1,7 @@
 ---
 import { Icon } from "astro-icon/components";
 import Layout from "../layouts/Layout.astro";
-import { cvUrl, askAiUrl } from "../links";
+import { cvUrl, askGoogleUrl } from "../links";
 import { getCollection } from "astro:content";
 import { sections } from "../sections";
 
@@ -34,20 +34,26 @@ const recent = (
 						height="150"
 					/>
 					<div class="contact-icons">
-						<a href="mailto:sabin.panta@usu.edu" aria-label="Email">
+						<a
+							href="mailto:sabin.panta@usu.edu"
+							aria-label="Email"
+							data-tooltip="Email"
+						>
 							<Icon name="mdi:email-outline" />
 						</a>
 						<a
-							href="https://www.linkedin.com/in/s-panta/"
+							href="https://linkedin.com"
 							aria-label="LinkedIn"
+							data-tooltip="LinkedIn"
 							target="_blank"
 							rel="noopener"
 						>
 							<Icon name="simple-icons:linkedin" />
 						</a>
 						<a
-							href="https://github.com/s-panta"
+							href="https://github.com"
 							aria-label="GitHub"
+							data-tooltip="GitHub"
 							target="_blank"
 							rel="noopener"
 						>
@@ -56,20 +62,21 @@ const recent = (
 						<a
 							href={cvUrl}
 							aria-label="CV (PDF)"
-							title="CV"
+							data-tooltip="CV"
 							target="_blank"
 							rel="noopener"
 						>
 							<Icon name="mdi:file-document-outline" />
 						</a>
 					</div>
+
 					<a
 						class="ask-ai"
-						href={askAiUrl}
+						href={askGoogleUrl}
 						target="_blank"
 						rel="noopener"
 					>
-						Ask AI about me
+						Search Google about me
 					</a>
 				</div>
 
@@ -103,20 +110,20 @@ const recent = (
 				<ul>
 					<li>
 						Graduate Research Assistant, Utah Water Research
-						Laboratory (2025 – present)
+						Laboratory (2025 - present)
 					</li>
 					<li>
-						Software Developer, Jankari Tech (2023 – 2025): data
+						Software Developer, Jankari Tech (2023 - 2025): data
 						ingestion pipelines and CI/CD
 					</li>
 					<li>
 						Civil Engineer, Hydro Engineering and Management Service
-						(2022 – 2023): hydrological analysis and GIS automation
+						(2022 - 2023): hydrological analysis and GIS automation
 						in Python
 					</li>
 					<li>
 						Civil and office engineering roles in construction,
-						Nepal (2020 – 2021)
+						Nepal (2020 - 2021)
 					</li>
 				</ul>
 			</section>

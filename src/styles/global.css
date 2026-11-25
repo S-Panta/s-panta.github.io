@@ -150,14 +150,43 @@ body {
 }
 
 .contact-icons a {
+    position: relative;
     color: inherit;
     display: inline-flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .contact-icons svg {
     width: 20px;
     height: 20px;
 }
+
+.contact-icons a::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    top: 140%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #1f2937;
+    color: #ffffff;
+    font-size: 0.75rem;
+    line-height: 1;
+    padding: 4px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 10;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.contact-icons a:hover::after,
+.contact-icons a:focus-visible::after {
+    opacity: 1;
+    visibility: visible;
+}
+
 
 .profile-photo {
     border-radius: 50%;
